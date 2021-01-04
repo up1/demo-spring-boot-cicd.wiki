@@ -1,5 +1,6 @@
 ## List of software
 * CI Server with [Jenkins](https://www.jenkins.io/)
+* VErsion Control with [Git](https://git-scm.com/)
 * Unit testing with [JUnit 5](https://junit.org/junit5/)
 * [SonarQube community version](https://www.sonarqube.org/downloads/) :: Static Code Analysis
   * [Parameters](https://docs.sonarqube.org/latest/analysis/analysis-parameters/)
