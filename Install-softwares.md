@@ -18,4 +18,4 @@ $docker container ps
 Access to `server:8081`
 
 * user=admin
-* password=admin
+* password=password
