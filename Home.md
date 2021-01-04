@@ -12,3 +12,4 @@
 * [SonarQube](https://docs.sonarqube.org/latest/analysis/jenkins/)
 * [Jacoco](https://plugins.jenkins.io/jacoco/)
 * [Publish over SSH](https://plugins.jenkins.io/publish-over-ssh/)
+* [Nexus Artifact Uploader](https://plugins.jenkins.io/nexus-artifact-uploader/)
